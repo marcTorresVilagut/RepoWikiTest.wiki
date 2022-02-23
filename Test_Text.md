@@ -2,6 +2,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam vel aliquet ipsum. 
 Some List of Items:
 * Item1
 * Item2
-> Subitem 2.1
-> Subitem 2.2
+  * Subitem 2.1
+  * Subitem 2.2
 * Item 3
